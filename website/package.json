@@ -1,0 +1,14 @@
+{
+  "name": "geometry-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "markdown-it": "13.0.2",
+    "markdown-it-dollarmath": "0.5.0",
+    "katex": "0.19.5",
+    "highlight.js": "11.13.0"
+  }
+}
